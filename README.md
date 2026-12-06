@@ -135,13 +135,13 @@ Stage-specific READMEs and study plans are retained as historical implementation
 
 ## Interactive demo
 
-After generating the Part 1 and Part 2 runs for the desired category (1-shot, seed 0), run:
+After installation, data preparation and model setup, run the following command. The demo reads calibration metadata from `published_results`, so you can skip the full experiments.
 
 ```powershell
 python demo/app.py
 ```
 
-Open **http://127.0.0.1:7860**. Select a product category and a preset, or upload a JPG/PNG. The local app performs live inference and displays the anomaly score, calibrated OK/NG decision, pixel heatmap, overlay, and downloadable JSON/images. It compares Template and B448; the demo does not implement S/M/J selection. Thresholds come from normal calibration images. It is not a hosted website or a throughput benchmark.
+Open **http://127.0.0.1:7860**. Choose a category and upload a JPG/PNG or select a VisA example. The default method is **S**. Template, B448, B672, M448, M672 and J are also available. Each runs live at 1-shot, seed 0. Inspect the score, calibrated OK/NG decision, pixel heatmap and overlay, then download images or JSON. See the [demo guide](demo/README.md) for comparisons, limitations and validation.
 
 For course submission, package the recorded video and representative outputs separately as `anomaly_demo.zip`; this code repository does not replace that Canvas deliverable. A final report PDF and its Overleaf source are maintained separately.
 

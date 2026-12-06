@@ -1,0 +1,290 @@
+[
+  {
+    "file": "capsules/test/good/011.JPG",
+    "method": "S",
+    "score": 0.1241217132876901,
+    "recorded": 0.1241217132876901,
+    "difference": 0.0,
+    "decision": "OK",
+    "recorded_decision": "OK"
+  },
+  {
+    "file": "capsules/test/good/011.JPG",
+    "method": "part2",
+    "score": 0.16291837294896444,
+    "recorded": 0.16291837294896444,
+    "difference": 0.0,
+    "decision": "OK",
+    "recorded_decision": "OK"
+  },
+  {
+    "file": "capsules/test/good/011.JPG",
+    "method": "part1",
+    "score": 0.4558296203613281,
+    "recorded": 0.4558296203613281,
+    "difference": 0.0,
+    "decision": "OK",
+    "recorded_decision": "OK"
+  },
+  {
+    "file": "capsules/test/bad/047.JPG",
+    "method": "S",
+    "score": 0.43116526919252735,
+    "recorded": 0.43116526919252735,
+    "difference": 0.0,
+    "decision": "NG",
+    "recorded_decision": "NG"
+  },
+  {
+    "file": "capsules/test/bad/047.JPG",
+    "method": "part2",
+    "score": 0.46495877106984457,
+    "recorded": 0.46495877106984457,
+    "difference": 0.0,
+    "decision": "NG",
+    "recorded_decision": "NG"
+  },
+  {
+    "file": "capsules/test/bad/047.JPG",
+    "method": "B672",
+    "score": 0.45165858724538016,
+    "recorded": 0.45165858724538016,
+    "difference": 0.0,
+    "decision": "NG",
+    "recorded_decision": "NG"
+  },
+  {
+    "file": "capsules/test/bad/047.JPG",
+    "method": "M448",
+    "score": 0.27899728616078695,
+    "recorded": 0.27899739344914753,
+    "difference": -1.072883605846009e-07,
+    "decision": "NG",
+    "recorded_decision": "NG"
+  },
+  {
+    "file": "capsules/test/bad/047.JPG",
+    "method": "M672",
+    "score": 0.24614575680564432,
+    "recorded": 0.24614575680564432,
+    "difference": 0.0,
+    "decision": "NG",
+    "recorded_decision": "NG"
+  },
+  {
+    "file": "capsules/test/bad/047.JPG",
+    "method": "J",
+    "score": 0.23254044091000275,
+    "recorded": 0.23254044091000275,
+    "difference": 0.0,
+    "decision": "NG",
+    "recorded_decision": "NG"
+  },
+  {
+    "file": "capsules/test/bad/047.JPG",
+    "method": "part1",
+    "score": 0.46682360768318176,
+    "recorded": 0.46682360768318176,
+    "difference": 0.0,
+    "decision": "OK",
+    "recorded_decision": "OK"
+  },
+  {
+    "file": "fryum/test/bad/031.JPG",
+    "method": "S",
+    "score": 0.10674872994422913,
+    "recorded": 0.10674872994422913,
+    "difference": 0.0,
+    "decision": "OK",
+    "recorded_decision": "OK"
+  },
+  {
+    "file": "fryum/test/bad/031.JPG",
+    "method": "part2",
+    "score": 0.13967284361521404,
+    "recorded": 0.13967284361521404,
+    "difference": 0.0,
+    "decision": "OK",
+    "recorded_decision": "OK"
+  },
+  {
+    "file": "fryum/test/bad/031.JPG",
+    "method": "part1",
+    "score": 0.5743846893310547,
+    "recorded": 0.5743846893310547,
+    "difference": 0.0,
+    "decision": "OK",
+    "recorded_decision": "OK"
+  },
+  {
+    "file": "candle/test/bad/051.JPG",
+    "method": "S",
+    "score": 0.17878475536902746,
+    "recorded": 0.17878475536902746,
+    "difference": 0.0,
+    "decision": "OK",
+    "recorded_decision": "OK"
+  },
+  {
+    "file": "candle/test/bad/051.JPG",
+    "method": "part2",
+    "score": 0.21012131734327835,
+    "recorded": 0.21012131734327835,
+    "difference": 0.0,
+    "decision": "OK",
+    "recorded_decision": "OK"
+  },
+  {
+    "file": "candle/test/bad/051.JPG",
+    "method": "part1",
+    "score": 0.6741381287574768,
+    "recorded": 0.6741381287574768,
+    "difference": 0.0,
+    "decision": "OK",
+    "recorded_decision": "OK"
+  },
+  {
+    "file": "candle/test/bad/051.JPG",
+    "method": "J",
+    "score": 0.14101837078730264,
+    "recorded": 0.14101837078730264,
+    "difference": 0.0,
+    "decision": "NG",
+    "recorded_decision": "NG"
+  },
+  {
+    "file": "candle/test/bad/068.JPG",
+    "method": "S",
+    "score": 0.5531973118583361,
+    "recorded": 0.5531973118583361,
+    "difference": 0.0,
+    "decision": "NG",
+    "recorded_decision": "NG"
+  },
+  {
+    "file": "candle/test/bad/068.JPG",
+    "method": "part2",
+    "score": 0.6060932387005199,
+    "recorded": 0.6060932387005199,
+    "difference": 0.0,
+    "decision": "NG",
+    "recorded_decision": "NG"
+  },
+  {
+    "file": "candle/test/bad/068.JPG",
+    "method": "part1",
+    "score": 0.670466423034668,
+    "recorded": 0.670466423034668,
+    "difference": 0.0,
+    "decision": "OK",
+    "recorded_decision": "OK"
+  },
+  {
+    "file": "cashew/test/good/467.JPG",
+    "method": "S",
+    "score": 0.11968433856964111,
+    "recorded": 0.11968433856964111,
+    "difference": 0.0,
+    "decision": "OK",
+    "recorded_decision": "OK"
+  },
+  {
+    "file": "cashew/test/good/467.JPG",
+    "method": "part2",
+    "score": 0.1406784847378731,
+    "recorded": 0.1406784847378731,
+    "difference": 0.0,
+    "decision": "OK",
+    "recorded_decision": "OK"
+  },
+  {
+    "file": "cashew/test/good/467.JPG",
+    "method": "part1",
+    "score": 0.611474871635437,
+    "recorded": 0.611474871635437,
+    "difference": 0.0,
+    "decision": "NG",
+    "recorded_decision": "NG"
+  },
+  {
+    "file": "candle/test/good/0363.JPG",
+    "method": "S",
+    "score": 0.20609148840109506,
+    "recorded": 0.20609148840109506,
+    "difference": 0.0,
+    "decision": "NG",
+    "recorded_decision": "NG"
+  },
+  {
+    "file": "candle/test/good/0363.JPG",
+    "method": "part2",
+    "score": 0.29888457601720636,
+    "recorded": 0.29888457601720636,
+    "difference": 0.0,
+    "decision": "NG",
+    "recorded_decision": "NG"
+  },
+  {
+    "file": "candle/test/good/0363.JPG",
+    "method": "part1",
+    "score": 0.706074595451355,
+    "recorded": 0.706074595451355,
+    "difference": 0.0,
+    "decision": "NG",
+    "recorded_decision": "NG"
+  },
+  {
+    "file": "chewinggum/test/bad/000.JPG",
+    "method": "S",
+    "score": 0.6452811691496108,
+    "recorded": 0.6452811691496108,
+    "difference": 0.0,
+    "decision": "NG",
+    "recorded_decision": "NG"
+  },
+  {
+    "file": "chewinggum/test/bad/000.JPG",
+    "method": "part2",
+    "score": 0.6797704895337423,
+    "recorded": 0.6797704895337423,
+    "difference": 0.0,
+    "decision": "NG",
+    "recorded_decision": "NG"
+  },
+  {
+    "file": "chewinggum/test/bad/000.JPG",
+    "method": "part1",
+    "score": 0.809155285358429,
+    "recorded": 0.809155285358429,
+    "difference": 0.0,
+    "decision": "OK",
+    "recorded_decision": "OK"
+  },
+  {
+    "file": "pipe_fryum/test/bad/000.JPG",
+    "method": "S",
+    "score": 0.3738446545600891,
+    "recorded": 0.3738446545600891,
+    "difference": 0.0,
+    "decision": "NG",
+    "recorded_decision": "NG"
+  },
+  {
+    "file": "pipe_fryum/test/bad/000.JPG",
+    "method": "part2",
+    "score": 0.4526216306469657,
+    "recorded": 0.4526216306469657,
+    "difference": 0.0,
+    "decision": "NG",
+    "recorded_decision": "NG"
+  },
+  {
+    "file": "pipe_fryum/test/bad/000.JPG",
+    "method": "part1",
+    "score": 0.5392184853553772,
+    "recorded": 0.5392184853553772,
+    "difference": 0.0,
+    "decision": "OK",
+    "recorded_decision": "OK"
+  }
+]

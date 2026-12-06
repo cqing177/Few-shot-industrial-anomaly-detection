@@ -1,8 +1,83 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Industrial Anomaly Detection · Live Demo</title>
-<style>body{margin:0;background:#eef2f6;color:#182437;font:16px system-ui}main{max-width:1200px;margin:40px auto;padding:24px}h1{font-size:34px}p{line-height:1.7;color:#526175}.box{background:white;padding:24px;border-radius:16px;margin:20px 0}form{display:flex;gap:16px;flex-wrap:wrap;align-items:end}label{display:grid;gap:8px}select,input,button{padding:12px;border:1px solid #ccd4df;border-radius:8px;font:inherit}button{background:#1459ce;color:white;cursor:pointer}button:disabled{opacity:.5}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(330px,1fr));gap:20px}.card{background:white;padding:20px;border-radius:16px}img{width:100%;max-height:420px;object-fit:contain}.badge{font-weight:bold;font-size:28px}.NG{color:#bd2634}.OK{color:#16815a}a{display:inline-block;margin:8px;color:#1459ce}#status{white-space:pre-wrap}small{color:#526175}</style>
-<main><h1>Industrial Product Anomaly Detection</h1><p>Upload a product image to compare template differencing with AnomalyDINO. Fixed at 1-shot / seed 0, with thresholds calibrated on normal images.</p>
-<div class="box"><form id="form"><label>Product category<select name="category" id="category">{% for c in categories %}<option>{{c}}</option>{% endfor %}</select></label><label>Method<select name="method"><option value="both">Compare both methods</option><option value="part1">Part 1 · Template differencing</option><option value="part2">Part 2 · AnomalyDINO</option></select></label><label>Example<select name="preset" id="preset"><option value="">Upload your own image</option>{% for p in presets %}<option>{{p}}</option>{% endfor %}</select></label><label>Product image<span id="choose-file" style="padding:12px;border:1px solid #ccd4df;border-radius:8px;cursor:pointer">Choose image</span><span id="filename">No image selected</span><input style="display:none" type="file" name="image" id="file" accept="image/png,image/jpeg"></label><button id="run">Run detection</button></form><p id="status">Select an example or upload an image. All examples run live inference.</p></div>
-<div id="input"></div><div class="cards" id="results"></div>
-<div class="box"><small>OK = score at or below the calibrated threshold; NG = score above it. Scores and heatmap scales are not directly comparable across methods. Uploaded images are assessed without ground-truth labels. Each experiment uses a fixed calibrated heatmap scale. Part 2 uses PCA seed 0 for each image, so results may differ slightly from batch experiments. Demo timings are separate from the benchmark timings in the report.</small></div></main>
-<script>const form=document.querySelector('#form'),preset=document.querySelector('#preset'),category=document.querySelector('#category');preset.onchange=()=>{if(preset.value)category.value=preset.value.split('/')[0]};document.querySelector('#choose-file').onclick=()=>document.querySelector('#file').click();document.querySelector('#file').onchange=()=>{preset.value='';document.querySelector('#filename').textContent=document.querySelector('#file').files[0]?.name||'No image selected'};category.onchange=()=>{if(preset.value&&!preset.value.startsWith(category.value+'/'))preset.value=''};
-form.onsubmit=async e=>{e.preventDefault();const button=document.querySelector('#run'),status=document.querySelector('#status');button.disabled=true;status.textContent='Running detection… First use initializes the model and reference feature bank. Please wait.';document.querySelector('#results').replaceChildren();try{const r=await fetch('/predict',{method:'POST',body:new FormData(form)}),d=await r.json();if(!r.ok)throw Error(d.error);const holder=document.querySelector('#input');holder.innerHTML='<div class="box"><h2>Input image</h2><img style="max-height:300px" id="original"></div>';document.querySelector('#original').src=d.input;for(const x of d.results){const card=document.createElement('div');card.className='card';card.innerHTML=`<h2>${x.method==='part1'?'Part 1 · Template differencing':'Part 2 · AnomalyDINO'}</h2><div class="badge ${x.decision}">${x.decision}</div><p>Anomaly score ${x.score.toFixed(6)} / Threshold ${x.threshold.toFixed(6)}<br>Detection time ${(x.seconds*1000).toFixed(1)} ms</p><h3>Anomaly heatmap</h3><img class="heat"><small>Color scale:0 — ${x.display_max.toFixed(4)}</small><h3>Overlay</h3><img class="overlay">`;card.querySelector('.heat').src=x.heatmap;card.querySelector('.overlay').src=x.overlay;for(const key of ['heatmap','overlay']){const a=document.createElement('a');a.href=x[key];a.download=x.method+'_'+key+'.png';a.textContent='Download '+(key==='heatmap'?'Heatmap':'Overlay');card.append(a)}document.querySelector('#results').append(card)}const download=document.createElement('a');const record={category:category.value,shots:1,seed:0,results:d.results.map(({heatmap,overlay,...rest})=>rest)};download.href='data:application/json;charset=utf-8,'+encodeURIComponent(JSON.stringify(record,null,2));download.download='detection_result.json';download.textContent='Download scores and decisions';document.querySelector('#results').append(download);status.textContent='Detection complete. Select another image to run again.'}catch(err){status.textContent='Detection failed: '+err.message}finally{button.disabled=false}};</script></html>
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Few-shot industrial inspection</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f1f5f7;color:#122d3d;font:17px/1.45 "Segoe UI",sans-serif}
+main{max-width:1450px;margin:auto;padding:28px 36px}header,.row,.metrics,.links{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+header,.row{justify-content:space-between}h1{font-size:36px;letter-spacing:-1px;margin:2px 0 18px}h2{margin:0;font-size:21px}
+.eyebrow,figcaption,label,.metric small{display:block;font-size:14px;font-weight:650;letter-spacing:1px;text-transform:uppercase;color:#496477}
+.eyebrow{color:#086c6b}.protocol{color:#476273;margin-bottom:14px}
+form,article{background:white;border:1px solid #d4dfe5;border-radius:12px;padding:20px 24px}
+form{display:grid;grid-template-columns:1fr 2.3fr 1.75fr auto;gap:16px;align-items:end}
+select,button,input{font:inherit;color:inherit;width:100%;min-width:0}select,button{height:46px;border:1px solid #b6c8d1;border-radius:6px;padding:0 10px;background:white}
+label{margin-bottom:6px}button{background:#006e6c;color:white;font-weight:650;cursor:pointer;padding:0 24px;border:none}
+button:hover{background:#005351}button:disabled{opacity:.65}input::file-selector-button{font:inherit;background:#e6eff2;border:0;border-radius:5px;padding:7px 14px;cursor:pointer;margin-right:12px}
+.upload{grid-column:1/-1;display:flex;align-items:center;gap:16px}.upload label{white-space:nowrap;margin:0}
+#status{margin:14px 2px;color:#385969;min-height:25px}article{margin-bottom:16px;border-top:4px solid #1a6671}
+.metrics{gap:36px;margin:14px 0 16px}.metric{font-size:28px;font-weight:600;font-variant-numeric:tabular-nums}
+.badge{padding:5px 21px;font-size:28px;font-weight:bold;border-radius:7px}.OK{background:#ddf5ea;color:#006446}.NG{background:#ffe7e4;color:#ab251c}
+.images{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}figure{margin:0}figcaption{margin-bottom:7px}
+img{display:block;width:100%;height:auto;max-height:clamp(210px,32vh,400px);object-fit:contain;background:#eef3f5;border-radius:4px}
+.legend{margin-left:auto;color:#425c6b;font-size:15px}.bar{display:inline-block;width:180px;height:11px;margin:0 9px;border-radius:3px;background:linear-gradient(90deg,#30123b,#466be3,#28bbec,#32e696,#a4fc3b,#f9ba38,#ed5014,#7a0403)}
+.links{margin-top:14px;font-size:16px}a{color:#006866;text-underline-offset:3px}footer{font-size:15px;color:#4d6574;margin:18px 2px}
+#preview{max-width:500px;margin:20px auto}#preview[hidden]{display:none}
+@media(max-width:960px){form{grid-template-columns:1fr 1fr}.legend{margin:0}main{padding:18px}.metrics{gap:15px}}
+@media(max-width:680px){form,.images{grid-template-columns:1fr}.upload{display:block}h1{font-size:28px}.bar{width:95px}}
+</style></head><body><main>
+<header><div><div class="eyebrow">VisA &nbsp; / &nbsp; Few-shot anomaly detection</div><h1>Industrial product inspection</h1></div>
+<div class="protocol">1 normal reference &nbsp; / &nbsp; Seed 0 &nbsp; / &nbsp; 20 calibration images</div></header>
+<form id="form">
+<div><label for="category">Product category</label><select name="category" id="category">{% for c in categories %}<option {{ 'selected' if c=='capsules' }}>{{c}}</option>{% endfor %}</select></div>
+<div><label for="method">Detection method</label><select name="method" id="method">{% for key,title in methods.items() %}<option value="{{key}}">{{title}}</option>{% endfor %}<optgroup label="Compare methods"><option value="compare">B448 vs S</option><option value="joint">S vs J</option><option value="both">Template vs B448</option></optgroup></select></div>
+<div><label for="preset">VisA example</label><select name="preset" id="preset"><option value="">Use uploaded image</option>{% for p in presets %}<option value="{{p}}">{{p.split('/')[0]}} / {{p.split('/')[-1]}} · sample {{loop.index}}</option>{% endfor %}</select></div>
+<button id="run">Run detection</button>
+<div class="upload"><label for="file">Product image</label><input type="file" name="image" id="file" accept="image/png,image/jpeg"></div>
+</form>
+<p id="status" role="status">Choose a JPEG or PNG, or select a VisA example. The first run builds the reference bank.</p>
+<img id="preview" hidden alt="Selected product">
+<section id="results"></section>
+<footer>NG means the anomaly score exceeds the category and method threshold. OK includes equality. The threshold is the 95th percentile of 20 normal calibration scores. Warmer colors indicate larger local differences. Scores are distances, not probabilities.</footer>
+</main><script>
+const $=id=>document.getElementById(id),form=$('form'),file=$('file'),preset=$('preset'),category=$('category'),statusLine=$('status'),out=$('results'),preview=$('preview');
+let url;
+function clearResult(){
+ out.replaceChildren();preview.hidden=!file.files.length;
+ statusLine.textContent='Ready to inspect. Check that the category matches the product.';
+}
+file.onchange=()=>{preset.value='';if(url)URL.revokeObjectURL(url);if(file.files.length){url=URL.createObjectURL(file.files[0]);preview.src=url}clearResult()};
+preset.onchange=()=>{if(preset.value){file.value='';category.value=preset.value.split('/')[0]}clearResult()};
+category.onchange=()=>{if(!preset.value.startsWith(category.value+'/'))preset.value='';clearResult()};
+$('method').onchange=clearResult;
+function download(parent,name,href,title){
+ const a=document.createElement('a');a.href=href;a.download=name;a.textContent=title;parent.append(a);
+}
+form.onsubmit=async e=>{
+ e.preventDefault();const body=new FormData(form),source=preset.value||file.files[0]?.name;
+ if(!source){statusLine.textContent='Choose a file or a VisA example first.';return}
+ for(const el of form.elements)el.disabled=true;
+ out.replaceChildren();statusLine.textContent='Running inference on '+source.split('/').pop()+' …';
+ try{
+  const response=await fetch('/predict',{method:'POST',body}),d=await response.json();
+  if(!response.ok)throw Error(d.error);
+  preview.hidden=true;
+  statusLine.textContent='Inspection complete · '+category.value+' / '+source.split('/').pop()+(preset.value?' · Dataset label: '+(source.includes('/bad/')?'defective':'normal')+' (shown after inference)':' · Uploaded image');
+  const record={category:category.value,source,shots:1,seed:0,results:d.results.map(({heatmap,overlay,...rest})=>rest)};
+  for(const x of d.results){
+   const card=document.createElement('article');
+   card.innerHTML='<h2></h2><div class="metrics"><span class="badge"></span><div class="metric"><small>Anomaly score</small>'+x.score.toFixed(6)+'</div><div class="metric"><small>OK / NG threshold</small>'+x.threshold.toFixed(6)+'</div><div class="legend">Pixel distance<br>0<span class="bar"></span>'+x.display_max.toFixed(2)+'+</div></div><div class="images"></div><div class="links"></div>';
+   card.querySelector('h2').textContent=x.description;
+   const badge=card.querySelector('.badge');badge.textContent=x.decision;badge.classList.add(x.decision);
+   for(const [title,src] of [['Input image',d.input],['Pixel anomaly heatmap',x.heatmap],['Overlay',x.overlay]]){
+    const fig=document.createElement('figure'),cap=document.createElement('figcaption'),im=new Image();
+    cap.textContent=title;im.src=src;im.alt=title;fig.append(cap,im);card.querySelector('.images').append(fig);
+   }
+   const links=card.querySelector('.links');
+   download(links,x.label+'_heatmap.png',x.heatmap,'Save heatmap');
+   download(links,x.label+'_overlay.png',x.overlay,'Save overlay');
+   download(links,'detection_result.json','data:application/json;charset=utf-8,'+encodeURIComponent(JSON.stringify(record,null,2)),'Save scores and decisions (JSON)');
+   out.append(card);
+  }
+ }catch(err){statusLine.textContent='Inspection failed. '+err.message}
+ finally{for(const el of form.elements)el.disabled=false}
+};
+</script></body></html>

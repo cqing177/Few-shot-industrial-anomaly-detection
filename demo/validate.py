@@ -1,21 +1,52 @@
-import sys,csv,json
+"""Compare actual demo uploads with recorded predictions. No experiment writes."""
+import csv
+import io
+import json
 from pathlib import Path
-sys.path.insert(0,'demo')
+import numpy as np
 import app as demo
-import torch
-from src.utils import limit_cpu_threads
-limit_cpu_threads(2);torch.manual_seed(0);torch.backends.cudnn.benchmark=False;torch.backends.cudnn.deterministic=True;torch.backends.cudnn.allow_tf32=False
-report=[]
-for file in demo.PRESETS:
- category=file.split('/')[0];raw=(demo.DATA/file).read_bytes()
- for method,folder in [('part1','part1_gpu'),('part2','part2_gpu_eval')]:
-  result=demo.predict(raw,category,method)
-  with (demo.ROOT/'results'/folder/category/'1shot_seed0/predictions.csv').open(encoding='utf-8-sig') as f:old=next(r for r in csv.DictReader(f) if r['file']==file)
-  item=dict(file=file,method=method,score=result['score'],recorded=float(old['score']),difference=result['score']-float(old['score']),decision=result['decision'],recorded_decision=old['decision'])
-  report.append(item);print(json.dumps(item),flush=True)
-Path('demo/validation.json').write_text(json.dumps(report,indent=2),encoding='utf-8')
-client=demo.app.test_client()
-assert client.get('/').status_code==200
-assert client.post('/predict',data={'category':'invalid'}).status_code==400
-assert client.post('/predict',data={'category':'candle','method':'part1','preset':demo.PRESETS[0]}).status_code==200
-print('HTTP checks PASS',flush=True)
+
+
+def rows(path):
+    with path.open(encoding="utf-8-sig", newline="") as f:
+        return list(csv.DictReader(f))
+
+
+def main():
+    demo.setup()
+    client = demo.app.test_client()
+    assert client.get("/").status_code == 200
+    assert client.post("/predict", data={"category": "invalid"}).status_code == 400
+    for category in demo.CATEGORIES:
+        for method in demo.METHODS:
+            refs, threshold = demo.metadata(category, method)
+            cal = rows(demo.folder(category, method) / "calibration.csv")
+            assert len(cal) == 20 and (demo.DATA / refs[0]).is_file()
+            assert abs(np.percentile([float(r["score"]) for r in cal], 95) - threshold) < 1e-9
+    report = []
+    for file in demo.PRESETS:
+        category = file.split("/")[0]
+        methods = list(demo.METHODS) if file == demo.PRESETS[1] else ["S", "part2", "part1"]
+        if file == "candle/test/bad/051.JPG":
+            methods.append("J")
+        for method in methods:
+            old = next(r for r in rows(demo.folder(category, method) / "predictions.csv") if r["file"] == file)
+            raw = (demo.DATA / file).read_bytes()
+            response = client.post("/predict", data=dict(category=category, method=method,
+                                  image=(io.BytesIO(raw), "unlabelled.jpg")))
+            assert response.status_code == 200, response.get_json().get("error")
+            result = response.get_json()["results"][0]
+            delta = result["score"] - float(old["score"])
+            item = dict(file=file, method=method, score=result["score"], recorded=float(old["score"]),
+                        difference=delta, decision=result["decision"], recorded_decision=old["decision"])
+            print(item, flush=True)
+            report.append(item)
+    assert client.post("/predict", data=dict(category="capsules", preset=demo.PRESETS[0],
+                                            method="compare")).status_code == 200
+    assert all(abs(r["difference"]) <= 1e-6 and r["decision"] == r["recorded_decision"] for r in report)
+    Path(__file__).with_name("validation.json").write_text(json.dumps(report, indent=2), encoding="utf-8")
+    print("PASS", len(report), "uploads and 42 thresholds")
+
+
+if __name__ == "__main__":
+    main()

@@ -1,39 +1,30 @@
-# 本地交互演示
+# Live industrial inspection
 
-## 启动
-
-在 VS Code PowerShell：
+Run from the project root after preparing the Python environment, VisA 1cls split and frozen DINOv2 ViT-S/14 source and checkpoint as described in the repository README. Use the same torch cache in the demo terminal. CUDA is required.
 
 ```powershell
-Set-Location 'D:\cv project2'
-& '.\.venv-part2\Scripts\python.exe' demo\app.py
+python demo/app.py
 ```
 
-浏览器打开 http://127.0.0.1:7860 。运行期间保留终端，Ctrl+C 结束。
-使用已有 .venv-part2（已检测到 Flask）、CUDA、VisA 数据和本机 Torch Hub 缓存。
-首次使用某类别/方法需初始化参考库，后续缓存复用。仅监听本机，不对网络公开。
+Open http://127.0.0.1:7860 and keep the terminal open. Stop with Ctrl+C. If the dataset is elsewhere, set `VISA_ROOT` to the directory containing the six category folders. In the original Windows workspace, use `.\.venv-part2\Scripts\python.exe demo/app.py` with the populated default torch cache.
 
-## 演示步骤
+The release reads reference filenames and calibrated thresholds from `published_results`. You can skip the full evaluation runs. In the original workspace the app also supports completed local runs under `results` and the adjacent `github-release/published_results` export. The app builds reference banks on demand and retains up to four in memory. It computes each query from the supplied pixels. It does not read test predictions or defect masks.
 
-1. 选择 candle，选择两种方法并排对比，加载 bad/068 预设，点击开始检测。
-2. 展示 Part 1 的漏报和 Part 2 的 NG；对比热图位置与分数/阈值。
-3. 切换 cashew 正常预设，展示 Part 1 误报、Part 2 正常。
-4. 切换 fryum 小缺陷预设和 candle 正常预设，坦诚展示仍存在的漏报/误报。
-5. 选择“上传自己的图片”，选择正确产品类别，上传 JPG/PNG 后实时检测。
-6. 下载热图、叠加图和 JSON 分数记录。录屏时展示选择/上传、运行、结果；暂不打包 zip。
+## Inspect an image
 
-预设并非预测回放：每次均实时推理，不读取测试标签或真实掩码进行判断。
-产品类别由用户指定，不是自动分类。固定 1-shot、seed 0；复用正式实验参考清单、阈值和固定色标。
-Part 1 需与参考图具有相同预处理尺寸（通常使用同类数据集采集比例），不自动扭曲输入尺寸；不匹配时明确报错，可选择仅 Part 2。
-不同方法异常分数和色标不可直接比较。界面耗时不包含首次模型/参考库初始化，不用作报告标准计时。
+1. Choose the category. Upload a JPEG or PNG, or choose a VisA example to fill the category automatically.
+2. Start with **S** (aligned 448 + 672 fusion). Other options are Template, B448, B672, M448, M672 and J. Pair views show B448 vs S, S vs J or Template vs B448.
+3. Click **Run detection**. Read the image score and threshold alongside the decision. Inspect the full-resolution heatmap and overlay. Save either PNG or the JSON record. A preset's dataset label appears after inference.
+4. Try capsules 011 (normal), capsules 047 (defect), fryum 031 (missed tiny defect) and candle 051 (compare S and J).
 
-Part 2 使用官方特征/旋转/前景处理及 FAISS CPU 检索，独立图片固定 PCA 随机种子 0。
-批量实验使用连续随机序列，所以任意图片不承诺与批量预测逐位一致；已选五个预设的两种方法实时检测均与已保存实验分数完全一致（validation.json）。
-验证命令：`python demo/validate.py`，不修改实验结果。演示程序本身不保存上传图片到实验目录。
+Inputs are limited to 20 megapixels, aspect ratios from 1:4 to 4:1 and a 20 MiB request. Template requires matching processed dimensions. Use upright images with framing similar to the reference.
 
-## 当前验收
+## Interpretation and checks
 
-- 五个案例 × 两种方法：实时分数完全一致，OK/NG 一致。
-- Flask 首页、预设检测和无效输入响应已检查。
-- 浏览器视觉布局和现场上传操作需启动后确认。
-- 尚未录制视频，也未生成 anomaly_demo.zip。
+All methods use one normal reference, selection 0. The threshold is the 95th percentile of the first 20 sorted normal training scores for that category and method. These images are excluded from the bank. NG means score strictly above threshold. The decision uses full precision. The displayed score is rounded. An OK result can miss a defect.
+
+DINO methods use the report's patch retrieval, foreground masking and full-grid top-1% pooling. Heatmaps use the report's fixed display ranges (0 to 0.5 for DINO, 0 to 0.65 for Template). Values above the range saturate visually. This has no effect on the score. The overlay blends 55% heatmap with 45% input. Neither color nor score is a defect probability.
+
+For independent uploads the PCA random seed resets to zero. The batch experiment advances a random stream, so small differences are possible. JSON seconds exclude bank construction and output encoding. Use the report for benchmarking.
+
+Run `python demo/validate.py` to recompute all 42 thresholds from calibration records and check 32 live uploads against recorded scores (absolute tolerance 1e-6) and decisions. It writes `demo/validation.json` after passing. This check uses selected examples and requires the full six-category data preparation.
