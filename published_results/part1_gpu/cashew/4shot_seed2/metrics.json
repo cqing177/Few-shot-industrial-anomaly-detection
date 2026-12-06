@@ -1,0 +1,30 @@
+{
+  "category": "cashew",
+  "shots": 4,
+  "seed": 2,
+  "test_images": 150,
+  "image_auroc": 0.5756,
+  "image_ap": 0.7569321101839163,
+  "pixel_auroc": 0.7336510642264165,
+  "pixel_ap": 0.2083870157976176,
+  "pixel_aupro_030": 0.3973151914571807,
+  "threshold": 0.5494046181440354,
+  "contract_id": "757be6a3161f3b4fe11a9780f15c5d453e4b8002c53833e8fd178e9d220a36ff",
+  "mean_inference_ms": 24.019827998708934,
+  "device": "cuda:0",
+  "gpu_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "peak_gpu_memory_mb": 31.72607421875,
+  "peak_gpu_reserved_mb": 666.0,
+  "peak_gpu_memory_including_evaluation_mb": 464.58154296875,
+  "short_edge": 448,
+  "input_shapes_hw": [
+    [
+      448,
+      476
+    ]
+  ],
+  "warmup_iterations": 5,
+  "timing": "synchronized wall time: CPU image decode/resize, host-device transfers, GPU difference/smoothing/aggregation; no learned feature extraction; excludes warmup, reference setup, saving and metrics",
+  "false_positives": 5,
+  "false_negatives": 80
+}

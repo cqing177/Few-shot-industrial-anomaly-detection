@@ -1,0 +1,33 @@
+{
+  "category": "chewinggum",
+  "shots": 1,
+  "seed": 2,
+  "short_edge": 448,
+  "geometry": "PIL bicubic short-edge resize; bottom/right crop to multiple of 14",
+  "sampling": "sorted eligible files [seed*shots:(seed+1)*shots], as official code",
+  "calibration": [
+    "chewinggum/train/good/000.JPG",
+    "chewinggum/train/good/001.JPG",
+    "chewinggum/train/good/002.JPG",
+    "chewinggum/train/good/003.JPG",
+    "chewinggum/train/good/004.JPG",
+    "chewinggum/train/good/005.JPG",
+    "chewinggum/train/good/007.JPG",
+    "chewinggum/train/good/008.JPG",
+    "chewinggum/train/good/009.JPG",
+    "chewinggum/train/good/010.JPG",
+    "chewinggum/train/good/011.JPG",
+    "chewinggum/train/good/014.JPG",
+    "chewinggum/train/good/015.JPG",
+    "chewinggum/train/good/016.JPG",
+    "chewinggum/train/good/017.JPG",
+    "chewinggum/train/good/018.JPG",
+    "chewinggum/train/good/019.JPG",
+    "chewinggum/train/good/020.JPG",
+    "chewinggum/train/good/021.JPG",
+    "chewinggum/train/good/022.JPG"
+  ],
+  "references": [
+    "chewinggum/train/good/025.JPG"
+  ]
+}

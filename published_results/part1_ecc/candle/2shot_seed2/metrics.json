@@ -1,0 +1,47 @@
+{
+  "category": "candle",
+  "shots": 2,
+  "seed": 2,
+  "test_images": 200,
+  "image_auroc": 0.7726,
+  "image_ap": 0.8048300399724305,
+  "pixel_auroc": 0.8190720570880364,
+  "pixel_ap": 0.005616133039615978,
+  "pixel_aupro_030": 0.6387111891555995,
+  "threshold": 0.6214361190795898,
+  "contract_id": "55b09b271d7c2d46f415dc304c65b39cb3f5db9618bc882a6587b5791ccfabb0",
+  "alignment": {
+    "method": "ECC",
+    "motion": "euclidean",
+    "scale": 0.5,
+    "iterations": 100,
+    "epsilon": 1e-05,
+    "gaussian_filter_size": 5,
+    "max_rotation_degrees": 15,
+    "max_translation_fraction": 0.15,
+    "min_overlap": 0.8,
+    "border": "unaligned reference outside valid warped support",
+    "rejection": "nonconvergence/nonfinite/bounds/overlap/no RGB MAE improvement",
+    "device": "CPU OpenCV (GPU difference and metrics)",
+    "coordinates": "warp reference into unchanged query coordinates"
+  },
+  "aligned_template_pairs": 399,
+  "fallback_template_pairs": 1,
+  "mean_inference_ms": 45.73884199780878,
+  "device": "cuda:0",
+  "gpu_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "peak_gpu_memory_mb": 17.5859375,
+  "peak_gpu_reserved_mb": 134.0,
+  "peak_gpu_memory_including_evaluation_mb": 91.212890625,
+  "short_edge": 448,
+  "input_shapes_hw": [
+    [
+      448,
+      490
+    ]
+  ],
+  "warmup_iterations": 5,
+  "timing": "synchronized wall time: CPU image decode/resize/ECC, host-device transfers, GPU difference/smoothing/aggregation; no learned feature extraction; excludes warmup, reference setup, saving and metrics",
+  "false_positives": 1,
+  "false_negatives": 79
+}

@@ -1,0 +1,49 @@
+{
+  "contract_id": "0c7cc40069cb5bc08d5b04c131199960986d4f44617959c5b0e3d40abc37e6eb",
+  "variant": "ml6912_448_672",
+  "layers_1based": [
+    6,
+    9,
+    12
+  ],
+  "scales": [
+    448,
+    672
+  ],
+  "layer_weights": [
+    0.3333333333333333,
+    0.3333333333333333,
+    0.3333333333333333
+  ],
+  "scale_weights": [
+    0.5,
+    0.5
+  ],
+  "threshold": 0.13475309897352147,
+  "pixel_display_threshold": 0.0865993112325668,
+  "calibration_map_order": [
+    "chewinggum/train/good/000.JPG",
+    "chewinggum/train/good/001.JPG",
+    "chewinggum/train/good/002.JPG",
+    "chewinggum/train/good/003.JPG",
+    "chewinggum/train/good/004.JPG",
+    "chewinggum/train/good/005.JPG",
+    "chewinggum/train/good/007.JPG",
+    "chewinggum/train/good/008.JPG",
+    "chewinggum/train/good/009.JPG",
+    "chewinggum/train/good/010.JPG",
+    "chewinggum/train/good/011.JPG",
+    "chewinggum/train/good/014.JPG",
+    "chewinggum/train/good/015.JPG",
+    "chewinggum/train/good/016.JPG",
+    "chewinggum/train/good/017.JPG",
+    "chewinggum/train/good/018.JPG",
+    "chewinggum/train/good/019.JPG",
+    "chewinggum/train/good/020.JPG",
+    "chewinggum/train/good/021.JPG",
+    "chewinggum/train/good/022.JPG"
+  ],
+  "feature_cache": false,
+  "display_rule": "99th percentile calibration distances; not a probability",
+  "normal_stage_regression": null
+}

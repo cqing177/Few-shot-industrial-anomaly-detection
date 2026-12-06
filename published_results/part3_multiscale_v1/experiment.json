@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "source_contract": "ed3e92dc840b4323259c6d95e858f67df7069f820bea6f79d749dd73c56621f6",
+  "validated_protocol_sha256": "a88ef308ffe6b2b0dcd28fdb3aba929577070c846efe348758dea7d152531089",
+  "validated_result_sha256": "2a101936e0af48b979b30bccee5294b01d0549dd6e428dcab460d37ebf825d05",
+  "code_sha256": {
+    "part3/multiscale.py": "14fb3ea7688080dea2a8e5fabc95aa51d88ba9e4c1abc98186487994f87dd82d",
+    "part3/validate_multiscale.py": "9b433d5d362db6c7d68224e89765cedf14fede5fdcb8bc42af342524ad426106",
+    "part3/evaluate_multiscale.py": "51fc584371ca54f246ab0e8858c6426fb38d8d1f03fc4c1373ac21267fad95ff",
+    "part2/protocol.py": "77aedbe0cb894a01bf0da8d8c2c839cd2c9eed805422d1ef70f8d120aeec3d07",
+    "part1/experiment.py": "aff5f0b9a97c776f76be84957a868e72c8b7a91df13c39fe45d55ae6c001f233",
+    "tools/gpu_part2_metrics.py": "3444907d5bfd94c0af3469f3a7affdc66ce32a5d644b3ee5a0dd122a26b7fef1"
+  },
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "python": "3.12.6",
+  "libraries": {
+    "torch": "2.13.0+cu126",
+    "torchvision": "0.28.0+cu126",
+    "numpy": "2.5.0",
+    "Pillow": "12.3.0",
+    "scipy": "1.18.0",
+    "opencv-python": "4.11.0.86",
+    "faiss-cpu": "1.16.0",
+    "scikit-learn": "1.9.0"
+  },
+  "settings": "Fixed validated feature/mask/score/calibration settings; 448/672/equal fusion; no feature cache; CPU FAISS; 2 threads",
+  "evaluation": "Unchanged Part 2 GPU full-resolution float64 pixel evaluator; AUPRO FPR cap .30; test-swept F1 separate from calibrated decisions",
+  "area_bins": {
+    "tiny_max": 0.001,
+    "small_max": 0.01
+  },
+  "roc_point": "Descriptive test ROC: best TPR with FPR <= .05; no interpolation; not a deployable calibration guarantee",
+  "timing": "Synchronized decode to native smoothed map, excludes output saving, calibration, bank setup, five reference warmups and evaluation",
+  "scope": "6 classes x 4 shot counts x 3 reference selections x 3 variants; subset CLI only controls scheduling",
+  "id": "8ae2b024b2a349d32a11109eb02d3e78ac9144ba612469847844d9ff9edfd3de"
+}

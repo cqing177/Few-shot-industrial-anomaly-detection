@@ -1,0 +1,31 @@
+{
+  "category": "pipe_fryum",
+  "shots": 1,
+  "seed": 2,
+  "contract_id": "ed3e92dc840b4323259c6d95e858f67df7069f820bea6f79d749dd73c56621f6",
+  "test_images": 150,
+  "threshold": 0.2697108940644698,
+  "mean_inference_ms": 115.16160733182915,
+  "memory_bank_patches": 9216,
+  "feature_dimension": 384,
+  "memory_bank_bytes": 14155776,
+  "reference_filenames": [
+    "026.JPG"
+  ],
+  "peak_gpu_memory_mb": 114.2744140625,
+  "peak_gpu_reserved_mb": 1604.0,
+  "memory_bank_setup_seconds": 0.5762792000314221,
+  "device": "cuda:0",
+  "gpu_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "peak_gpu_memory_including_evaluation_mb": 114.2744140625,
+  "short_edge": 448,
+  "input_shapes_hw": [
+    [
+      448,
+      504
+    ]
+  ],
+  "false_positives": 6,
+  "false_negatives": 17,
+  "timing": "CUDA-synchronized wall time including decode/resize/normalize, transfers, frozen backbone, query PCA/mask, CPU FAISS, image scoring and native map resize/smoothing; excludes model load, bank setup, calibration, warmup, callback saving, plotting and evaluation"
+}

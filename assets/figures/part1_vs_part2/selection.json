@@ -1,0 +1,62 @@
+[
+  {
+    "file": "candle/test/bad/068.JPG",
+    "shots": 1,
+    "seed": 0,
+    "mask_fraction": 0.015120903213416977,
+    "part1_score": 0.670466423034668,
+    "part1_threshold": 0.6846878319978714,
+    "part1_decision": "OK",
+    "part2_score": 0.6060932387005199,
+    "part2_threshold": 0.25081164051185956,
+    "part2_decision": "NG"
+  },
+  {
+    "file": "capsules/test/bad/047.JPG",
+    "shots": 1,
+    "seed": 0,
+    "mask_fraction": 0.006670666666666667,
+    "part1_score": 0.46682360768318176,
+    "part1_threshold": 0.4772224470973015,
+    "part1_decision": "OK",
+    "part2_score": 0.46495877106984457,
+    "part2_threshold": 0.16798261483510338,
+    "part2_decision": "NG"
+  },
+  {
+    "file": "cashew/test/good/467.JPG",
+    "shots": 1,
+    "seed": 0,
+    "mask_fraction": 0.0,
+    "part1_score": 0.611474871635437,
+    "part1_threshold": 0.5976497769355774,
+    "part1_decision": "NG",
+    "part2_score": 0.1406784847378731,
+    "part2_threshold": 0.21948885686695577,
+    "part2_decision": "OK"
+  },
+  {
+    "file": "fryum/test/bad/031.JPG",
+    "shots": 1,
+    "seed": 0,
+    "mask_fraction": 0.00011066666666666667,
+    "part1_score": 0.5743846893310547,
+    "part1_threshold": 0.6810968160629273,
+    "part1_decision": "OK",
+    "part2_score": 0.13967284361521404,
+    "part2_threshold": 0.17207442124684652,
+    "part2_decision": "OK"
+  },
+  {
+    "file": "candle/test/good/0363.JPG",
+    "shots": 1,
+    "seed": 0,
+    "mask_fraction": 0.0,
+    "part1_score": 0.706074595451355,
+    "part1_threshold": 0.6846878319978714,
+    "part1_decision": "NG",
+    "part2_score": 0.29888457601720636,
+    "part2_threshold": 0.25081164051185956,
+    "part2_decision": "NG"
+  }
+]

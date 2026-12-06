@@ -1,0 +1,21 @@
+{
+  "category": "pipe_fryum",
+  "shots": 4,
+  "seed": 1,
+  "variant": "ml6912_672",
+  "test_images": 150,
+  "threshold": 0.10894344902038575,
+  "memory_bank_mib": 121.5,
+  "memory_bank_patches": 82944,
+  "memory_bank_setup_seconds": 2.996749100013403,
+  "calibration_seconds_including_saving": 9.124056500004372,
+  "mean_inference_ms": 430.22520133294165,
+  "median_inference_ms": 434.7323999973014,
+  "peak_gpu_memory_mb": 149.681640625,
+  "peak_gpu_reserved_mb": 178.0,
+  "construction_peak_gpu_memory_mb": 150.28662109375,
+  "calibration_peak_gpu_memory_mb": 149.681640625,
+  "bank_sampled_peak_rss_mib": 2203.68359375,
+  "test_sampled_peak_rss_mib": 2060.8984375,
+  "inference_stage_wall_seconds": 79.03760109998984
+}

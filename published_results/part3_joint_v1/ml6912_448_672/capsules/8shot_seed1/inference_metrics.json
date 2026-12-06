@@ -1,0 +1,21 @@
+{
+  "category": "capsules",
+  "shots": 8,
+  "seed": 1,
+  "variant": "ml6912_448_672",
+  "test_images": 160,
+  "threshold": 0.11307733137817944,
+  "memory_bank_mib": 324.0,
+  "memory_bank_patches": 221184,
+  "memory_bank_setup_seconds": 11.704143799986923,
+  "calibration_seconds_including_saving": 36.223598099983064,
+  "mean_inference_ms": 1684.7295725006916,
+  "median_inference_ms": 1663.6283499974525,
+  "peak_gpu_memory_mb": 173.2138671875,
+  "peak_gpu_reserved_mb": 236.0,
+  "construction_peak_gpu_memory_mb": 173.2138671875,
+  "calibration_peak_gpu_memory_mb": 173.2138671875,
+  "bank_sampled_peak_rss_mib": 3117.66015625,
+  "test_sampled_peak_rss_mib": 2540.62890625,
+  "inference_stage_wall_seconds": 321.2987201999931
+}

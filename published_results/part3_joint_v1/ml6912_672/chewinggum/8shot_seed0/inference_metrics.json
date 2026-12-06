@@ -1,0 +1,21 @@
+{
+  "category": "chewinggum",
+  "shots": 8,
+  "seed": 0,
+  "variant": "ml6912_672",
+  "test_images": 150,
+  "threshold": 0.11335936001053563,
+  "memory_bank_mib": 256.5,
+  "memory_bank_patches": 175104,
+  "memory_bank_setup_seconds": 5.706767099996796,
+  "calibration_seconds_including_saving": 14.816003300016746,
+  "mean_inference_ms": 749.8459433333483,
+  "median_inference_ms": 738.452050005435,
+  "peak_gpu_memory_mb": 151.1337890625,
+  "peak_gpu_reserved_mb": 182.0,
+  "construction_peak_gpu_memory_mb": 151.1337890625,
+  "calibration_peak_gpu_memory_mb": 151.1337890625,
+  "bank_sampled_peak_rss_mib": 3229.76953125,
+  "test_sampled_peak_rss_mib": 2945.5078125,
+  "inference_stage_wall_seconds": 135.7291979000147
+}

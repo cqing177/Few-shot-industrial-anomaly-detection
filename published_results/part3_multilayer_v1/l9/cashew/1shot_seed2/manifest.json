@@ -1,0 +1,33 @@
+{
+  "category": "cashew",
+  "shots": 1,
+  "seed": 2,
+  "short_edge": 448,
+  "geometry": "PIL bicubic short-edge resize; bottom/right crop to multiple of 14",
+  "sampling": "sorted eligible files [seed*shots:(seed+1)*shots], as official code",
+  "calibration": [
+    "cashew/train/good/000.JPG",
+    "cashew/train/good/001.JPG",
+    "cashew/train/good/002.JPG",
+    "cashew/train/good/003.JPG",
+    "cashew/train/good/004.JPG",
+    "cashew/train/good/005.JPG",
+    "cashew/train/good/007.JPG",
+    "cashew/train/good/008.JPG",
+    "cashew/train/good/009.JPG",
+    "cashew/train/good/010.JPG",
+    "cashew/train/good/011.JPG",
+    "cashew/train/good/014.JPG",
+    "cashew/train/good/015.JPG",
+    "cashew/train/good/016.JPG",
+    "cashew/train/good/017.JPG",
+    "cashew/train/good/018.JPG",
+    "cashew/train/good/019.JPG",
+    "cashew/train/good/020.JPG",
+    "cashew/train/good/021.JPG",
+    "cashew/train/good/022.JPG"
+  ],
+  "references": [
+    "cashew/train/good/026.JPG"
+  ]
+}

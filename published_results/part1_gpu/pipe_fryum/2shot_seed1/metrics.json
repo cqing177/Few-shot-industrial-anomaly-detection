@@ -1,0 +1,30 @@
+{
+  "category": "pipe_fryum",
+  "shots": 2,
+  "seed": 1,
+  "test_images": 150,
+  "image_auroc": 0.5328,
+  "image_ap": 0.7340343602509214,
+  "pixel_auroc": 0.9623947176091745,
+  "pixel_ap": 0.22509699871021663,
+  "pixel_aupro_030": 0.826304312079836,
+  "threshold": 0.5516946882009506,
+  "contract_id": "757be6a3161f3b4fe11a9780f15c5d453e4b8002c53833e8fd178e9d220a36ff",
+  "mean_inference_ms": 22.253416002883263,
+  "device": "cuda:0",
+  "gpu_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "peak_gpu_memory_mb": 18.08837890625,
+  "peak_gpu_reserved_mb": 1906.0,
+  "peak_gpu_memory_including_evaluation_mb": 500.74072265625,
+  "short_edge": 448,
+  "input_shapes_hw": [
+    [
+      448,
+      504
+    ]
+  ],
+  "warmup_iterations": 5,
+  "timing": "synchronized wall time: CPU image decode/resize, host-device transfers, GPU difference/smoothing/aggregation; no learned feature extraction; excludes warmup, reference setup, saving and metrics",
+  "false_positives": 0,
+  "false_negatives": 90
+}

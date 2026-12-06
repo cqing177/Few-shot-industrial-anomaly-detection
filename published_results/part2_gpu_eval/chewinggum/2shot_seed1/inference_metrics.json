@@ -1,0 +1,32 @@
+{
+  "category": "chewinggum",
+  "shots": 2,
+  "seed": 1,
+  "contract_id": "ed3e92dc840b4323259c6d95e858f67df7069f820bea6f79d749dd73c56621f6",
+  "test_images": 150,
+  "threshold": 0.18948696826895078,
+  "mean_inference_ms": 125.67254533486752,
+  "memory_bank_patches": 19456,
+  "feature_dimension": 384,
+  "memory_bank_bytes": 29884416,
+  "reference_filenames": [
+    "025.JPG",
+    "026.JPG"
+  ],
+  "peak_gpu_memory_mb": 114.8369140625,
+  "peak_gpu_reserved_mb": 802.0,
+  "memory_bank_setup_seconds": 0.8609031999949366,
+  "device": "cuda:0",
+  "gpu_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "peak_gpu_memory_including_evaluation_mb": 114.8369140625,
+  "short_edge": 448,
+  "input_shapes_hw": [
+    [
+      448,
+      532
+    ]
+  ],
+  "false_positives": 11,
+  "false_negatives": 2,
+  "timing": "CUDA-synchronized wall time including decode/resize/normalize, transfers, frozen backbone, query PCA/mask, CPU FAISS, image scoring and native map resize/smoothing; excludes model load, bank setup, calibration, warmup, callback saving, plotting and evaluation"
+}

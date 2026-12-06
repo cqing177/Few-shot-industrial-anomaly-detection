@@ -1,0 +1,47 @@
+{
+  "contract_id": "0c7cc40069cb5bc08d5b04c131199960986d4f44617959c5b0e3d40abc37e6eb",
+  "variant": "ml6912_672",
+  "layers_1based": [
+    6,
+    9,
+    12
+  ],
+  "scales": [
+    672
+  ],
+  "layer_weights": [
+    0.3333333333333333,
+    0.3333333333333333,
+    0.3333333333333333
+  ],
+  "scale_weights": [
+    1.0
+  ],
+  "threshold": 0.1752285172834116,
+  "pixel_display_threshold": 0.1387414687871932,
+  "calibration_map_order": [
+    "capsules/train/good/000.JPG",
+    "capsules/train/good/001.JPG",
+    "capsules/train/good/002.JPG",
+    "capsules/train/good/003.JPG",
+    "capsules/train/good/004.JPG",
+    "capsules/train/good/005.JPG",
+    "capsules/train/good/006.JPG",
+    "capsules/train/good/007.JPG",
+    "capsules/train/good/008.JPG",
+    "capsules/train/good/009.JPG",
+    "capsules/train/good/010.JPG",
+    "capsules/train/good/012.JPG",
+    "capsules/train/good/014.JPG",
+    "capsules/train/good/015.JPG",
+    "capsules/train/good/017.JPG",
+    "capsules/train/good/018.JPG",
+    "capsules/train/good/019.JPG",
+    "capsules/train/good/020.JPG",
+    "capsules/train/good/021.JPG",
+    "capsules/train/good/022.JPG"
+  ],
+  "feature_cache": false,
+  "display_rule": "99th percentile calibration distances; not a probability",
+  "normal_stage_regression": null
+}

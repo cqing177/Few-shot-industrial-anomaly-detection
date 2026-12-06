@@ -1,0 +1,9 @@
+{
+  "threshold": 0.567684817314148,
+  "pixel_display_threshold": 0.41393935680389404,
+  "smoothing_sigma": 2.0,
+  "image_score": "mean of largest ceil(1% of pixels)",
+  "pixel_metric_grid": "original image/mask resolution; bilinear upsample continuous map as in official AnomalyDINO",
+  "pixel_display_rule": "99th percentile of calibration pixels; 3x3 open then close",
+  "normalization": "RGB/255; no per-test-image score normalization"
+}

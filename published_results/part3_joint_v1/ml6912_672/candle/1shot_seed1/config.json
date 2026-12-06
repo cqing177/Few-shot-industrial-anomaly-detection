@@ -1,0 +1,47 @@
+{
+  "contract_id": "0c7cc40069cb5bc08d5b04c131199960986d4f44617959c5b0e3d40abc37e6eb",
+  "variant": "ml6912_672",
+  "layers_1based": [
+    6,
+    9,
+    12
+  ],
+  "scales": [
+    672
+  ],
+  "layer_weights": [
+    0.3333333333333333,
+    0.3333333333333333,
+    0.3333333333333333
+  ],
+  "scale_weights": [
+    1.0
+  ],
+  "threshold": 0.15541400400300823,
+  "pixel_display_threshold": 0.09823776066303237,
+  "calibration_map_order": [
+    "candle/train/good/0000.JPG",
+    "candle/train/good/0001.JPG",
+    "candle/train/good/0002.JPG",
+    "candle/train/good/0003.JPG",
+    "candle/train/good/0004.JPG",
+    "candle/train/good/0005.JPG",
+    "candle/train/good/0006.JPG",
+    "candle/train/good/0007.JPG",
+    "candle/train/good/0008.JPG",
+    "candle/train/good/0009.JPG",
+    "candle/train/good/0010.JPG",
+    "candle/train/good/0012.JPG",
+    "candle/train/good/0014.JPG",
+    "candle/train/good/0015.JPG",
+    "candle/train/good/0017.JPG",
+    "candle/train/good/0018.JPG",
+    "candle/train/good/0019.JPG",
+    "candle/train/good/0020.JPG",
+    "candle/train/good/0021.JPG",
+    "candle/train/good/0022.JPG"
+  ],
+  "feature_cache": false,
+  "display_rule": "99th percentile calibration distances; not a probability",
+  "normal_stage_regression": null
+}

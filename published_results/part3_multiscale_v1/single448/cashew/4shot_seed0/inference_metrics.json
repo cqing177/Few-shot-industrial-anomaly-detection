@@ -1,0 +1,17 @@
+{
+  "category": "cashew",
+  "shots": 4,
+  "seed": 0,
+  "variant": "single448",
+  "test_images": 150,
+  "threshold": 0.18188687309622767,
+  "memory_bank_mib": 51.0,
+  "memory_bank_patches": 34816,
+  "memory_bank_setup_seconds": 1.2863980999973137,
+  "mean_inference_ms": 645.9650853330579,
+  "peak_gpu_memory_mb": 112.251953125,
+  "peak_gpu_reserved_mb": 130.0,
+  "baseline_calibration_error": 0.0,
+  "baseline_test_score_error": 0.0,
+  "baseline_test_map_error": 0.0
+}

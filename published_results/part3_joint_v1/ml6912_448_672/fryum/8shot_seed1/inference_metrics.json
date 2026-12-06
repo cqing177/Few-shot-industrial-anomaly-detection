@@ -1,0 +1,21 @@
+{
+  "category": "fryum",
+  "shots": 8,
+  "seed": 1,
+  "variant": "ml6912_448_672",
+  "test_images": 150,
+  "threshold": 0.07490896766676622,
+  "memory_bank_mib": 324.0,
+  "memory_bank_patches": 221184,
+  "memory_bank_setup_seconds": 12.067334199993638,
+  "calibration_seconds_including_saving": 23.5722620000015,
+  "mean_inference_ms": 1193.3564479996373,
+  "median_inference_ms": 1162.5308500078972,
+  "peak_gpu_memory_mb": 173.2138671875,
+  "peak_gpu_reserved_mb": 236.0,
+  "construction_peak_gpu_memory_mb": 173.2138671875,
+  "calibration_peak_gpu_memory_mb": 173.2138671875,
+  "bank_sampled_peak_rss_mib": 3629.890625,
+  "test_sampled_peak_rss_mib": 3265.53515625,
+  "inference_stage_wall_seconds": 219.29775789999985
+}

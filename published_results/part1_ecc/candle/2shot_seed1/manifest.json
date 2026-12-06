@@ -1,0 +1,34 @@
+{
+  "category": "candle",
+  "shots": 2,
+  "seed": 1,
+  "short_edge": 448,
+  "geometry": "PIL bicubic short-edge resize; bottom/right crop to multiple of 14",
+  "sampling": "sorted eligible files [seed*shots:(seed+1)*shots], as official code",
+  "calibration": [
+    "candle/train/good/0000.JPG",
+    "candle/train/good/0001.JPG",
+    "candle/train/good/0002.JPG",
+    "candle/train/good/0003.JPG",
+    "candle/train/good/0004.JPG",
+    "candle/train/good/0005.JPG",
+    "candle/train/good/0006.JPG",
+    "candle/train/good/0007.JPG",
+    "candle/train/good/0008.JPG",
+    "candle/train/good/0009.JPG",
+    "candle/train/good/0010.JPG",
+    "candle/train/good/0012.JPG",
+    "candle/train/good/0014.JPG",
+    "candle/train/good/0015.JPG",
+    "candle/train/good/0017.JPG",
+    "candle/train/good/0018.JPG",
+    "candle/train/good/0019.JPG",
+    "candle/train/good/0020.JPG",
+    "candle/train/good/0021.JPG",
+    "candle/train/good/0022.JPG"
+  ],
+  "references": [
+    "candle/train/good/0028.JPG",
+    "candle/train/good/0029.JPG"
+  ]
+}

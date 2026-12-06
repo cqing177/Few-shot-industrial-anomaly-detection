@@ -1,0 +1,17 @@
+{
+  "category": "capsules",
+  "shots": 2,
+  "seed": 1,
+  "variant": "single672",
+  "test_images": 160,
+  "threshold": 0.15305999394725353,
+  "memory_bank_mib": 81.0,
+  "memory_bank_patches": 55296,
+  "memory_bank_setup_seconds": 2.162898100010352,
+  "mean_inference_ms": 504.3547968734856,
+  "peak_gpu_memory_mb": 155.7197265625,
+  "peak_gpu_reserved_mb": 214.0,
+  "baseline_calibration_error": null,
+  "baseline_test_score_error": null,
+  "baseline_test_map_error": null
+}

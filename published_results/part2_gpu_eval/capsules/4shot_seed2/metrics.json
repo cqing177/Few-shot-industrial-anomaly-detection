@@ -1,0 +1,40 @@
+{
+  "category": "capsules",
+  "shots": 4,
+  "seed": 2,
+  "contract_id": "ed3e92dc840b4323259c6d95e858f67df7069f820bea6f79d749dd73c56621f6",
+  "test_images": 160,
+  "threshold": 0.13811667660872143,
+  "mean_inference_ms": 289.9195712489018,
+  "memory_bank_patches": 49152,
+  "feature_dimension": 384,
+  "memory_bank_bytes": 75497472,
+  "reference_filenames": [
+    "034.JPG",
+    "035.JPG",
+    "036.JPG",
+    "037.JPG"
+  ],
+  "peak_gpu_memory_mb": 121.21826171875,
+  "peak_gpu_reserved_mb": 356.0,
+  "memory_bank_setup_seconds": 1.6882848999812268,
+  "device": "cuda:0",
+  "gpu_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "peak_gpu_memory_including_evaluation_mb": 264.88134765625,
+  "short_edge": 448,
+  "input_shapes_hw": [
+    [
+      448,
+      672
+    ]
+  ],
+  "false_positives": 5,
+  "false_negatives": 3,
+  "timing": "CUDA-synchronized wall time including decode/resize/normalize, transfers, frozen backbone, query PCA/mask, CPU FAISS, image scoring and native map resize/smoothing; excludes model load, bank setup, calibration, warmup, callback saving, plotting and evaluation",
+  "pixel_auroc": 0.9550130852313147,
+  "pixel_f1_max": 0.49626077074286024,
+  "pixel_aupro_030": 0.9539712513783942,
+  "image_auroc": 0.9891666666666667,
+  "image_ap": 0.9935668761693799,
+  "image_f1_max": 0.9607843137254902
+}

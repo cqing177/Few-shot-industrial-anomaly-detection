@@ -1,0 +1,24 @@
+{
+  "alignment": {
+    "method": "ECC",
+    "motion": "euclidean",
+    "scale": 0.5,
+    "iterations": 100,
+    "epsilon": 1e-05,
+    "gaussian_filter_size": 5,
+    "max_rotation_degrees": 15,
+    "max_translation_fraction": 0.15,
+    "min_overlap": 0.8,
+    "border": "unaligned reference outside valid warped support",
+    "rejection": "nonconvergence/nonfinite/bounds/overlap/no RGB MAE improvement",
+    "device": "CPU OpenCV (GPU difference and metrics)",
+    "coordinates": "warp reference into unchanged query coordinates"
+  },
+  "threshold": 0.48415481895208357,
+  "pixel_display_threshold": 0.393297016620636,
+  "smoothing_sigma": 2.0,
+  "image_score": "mean of largest ceil(1% of pixels)",
+  "pixel_metric_grid": "original image/mask resolution; bilinear upsample continuous map as in official AnomalyDINO",
+  "pixel_display_rule": "99th percentile of calibration pixels; 3x3 open then close",
+  "normalization": "RGB/255; no per-test-image score normalization"
+}

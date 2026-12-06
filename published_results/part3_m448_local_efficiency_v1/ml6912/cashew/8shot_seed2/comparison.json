@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "tolerance": 1e-05,
+  "test": {
+    "images": 150,
+    "max_abs_score_error": 1.1220574379078307e-06,
+    "mean_abs_score_error": 7.754067579986608e-08,
+    "mask_mismatches": 0,
+    "decision_mismatches": 0
+  },
+  "calibration": {
+    "images": 20,
+    "max_abs_score_error": 2.0414590837236624e-07,
+    "mean_abs_score_error": 7.379800081100396e-08,
+    "mask_mismatches": 0
+  },
+  "threshold_abs_error": 7.636845109071366e-08,
+  "scope": "Scores, thresholds, decisions and PCA masks; no pixel-map or AUROC recomputation"
+}

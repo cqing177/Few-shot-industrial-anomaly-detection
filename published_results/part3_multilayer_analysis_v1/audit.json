@@ -1,0 +1,53 @@
+{
+  "status": "PASS",
+  "runs": 180,
+  "hashed_artifacts": 30291,
+  "gt_masks_checked": 600,
+  "source_contract": "ed3e92dc840b4323259c6d95e858f67df7069f820bea6f79d749dd73c56621f6",
+  "experiment_contract": "f2e62729cd57c12ab6fb6e8c74f287918b9cacf823403849eb3ea3f44b0fdd62",
+  "variants": {
+    "b12": 72,
+    "l6": 18,
+    "l9": 18,
+    "ml6912": 72
+  },
+  "tiny_images_by_category": {
+    "candle": 37,
+    "capsules": 39,
+    "cashew": 38,
+    "chewinggum": 6,
+    "fryum": 36,
+    "pipe_fryum": 39
+  },
+  "max_baseline_reproduction_errors": {
+    "max_score_error": 1.7300248146001618e-06,
+    "image_auroc": 0.0,
+    "pixel_auroc": 3.8926555201435065e-08,
+    "pixel_aupro_030": 1.7689220532801642e-07
+  },
+  "baseline_scale_metric_errors": {
+    "image_auroc": 1.1102230246251565e-16,
+    "pixel_auroc": 3.8926555201435065e-08,
+    "pixel_aupro_030": 1.7689220532801642e-07,
+    "tiny_recall": 1.1102230246251565e-16,
+    "fpr_calibrated": 6.591949208711867e-17,
+    "fnr_calibrated": 0.0
+  },
+  "checks": [
+    "all run and validation artifact SHA256 seals",
+    "source/code/validation contract identity",
+    "180 unique scheduled runs",
+    "original reference/calibration manifests",
+    "paired mask hashes",
+    "independent image AUROC and calibrated FPR/FNR",
+    "GT areas and size-bin recalls",
+    "all per-run and class/macro summary mean/std values",
+    "baseline original test decisions"
+  ],
+  "limitations": [
+    "Pixel AUROC/AUPRO accepted from sealed outputs of unchanged evaluator; not rerun",
+    "No independent object/background annotation; normal FPR is not background FPR",
+    "3 reference selections share test images; descriptive, no significance claim",
+    "Cross-scale performance comparison is descriptive across devices; timing is not compared"
+  ]
+}

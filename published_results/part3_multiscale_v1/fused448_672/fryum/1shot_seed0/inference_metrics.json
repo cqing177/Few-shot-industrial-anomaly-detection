@@ -1,0 +1,17 @@
+{
+  "category": "fryum",
+  "shots": 1,
+  "seed": 0,
+  "variant": "fused448_672",
+  "test_images": 150,
+  "threshold": 0.1283374203478589,
+  "memory_bank_mib": 40.5,
+  "memory_bank_patches": 27648,
+  "memory_bank_setup_seconds": 1.4836129999894183,
+  "mean_inference_ms": 352.88007600116543,
+  "peak_gpu_memory_mb": 155.7197265625,
+  "peak_gpu_reserved_mb": 214.0,
+  "baseline_calibration_error": null,
+  "baseline_test_score_error": null,
+  "baseline_test_map_error": null
+}

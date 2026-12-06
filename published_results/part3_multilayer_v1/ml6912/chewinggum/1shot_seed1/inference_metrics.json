@@ -1,0 +1,17 @@
+{
+  "category": "chewinggum",
+  "shots": 1,
+  "seed": 1,
+  "variant": "ml6912",
+  "test_images": 150,
+  "threshold": 0.22843916354080043,
+  "memory_bank_mib": 14.25,
+  "memory_bank_patches": 9728,
+  "memory_bank_setup_seconds": 0.4738149370004976,
+  "mean_inference_ms": 196.18045928669744,
+  "peak_gpu_memory_mb": 118.40087890625,
+  "peak_gpu_reserved_mb": 132.0,
+  "construction_peak_gpu_memory_mb": 118.40087890625,
+  "baseline_calibration_error": null,
+  "baseline_test_score_error": null
+}

@@ -1,0 +1,17 @@
+{
+  "category": "capsules",
+  "shots": 2,
+  "seed": 2,
+  "variant": "ml6912",
+  "test_images": 160,
+  "threshold": 0.22275502860546112,
+  "memory_bank_mib": 36.0,
+  "memory_bank_patches": 24576,
+  "memory_bank_setup_seconds": 0.7464660409996213,
+  "mean_inference_ms": 376.1781521437797,
+  "peak_gpu_memory_mb": 124.978515625,
+  "peak_gpu_reserved_mb": 152.0,
+  "construction_peak_gpu_memory_mb": 124.978515625,
+  "baseline_calibration_error": null,
+  "baseline_test_score_error": null
+}

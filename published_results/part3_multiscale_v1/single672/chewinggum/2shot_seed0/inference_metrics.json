@@ -1,0 +1,17 @@
+{
+  "category": "chewinggum",
+  "shots": 2,
+  "seed": 0,
+  "variant": "single672",
+  "test_images": 150,
+  "threshold": 0.1463416866682194,
+  "memory_bank_mib": 64.125,
+  "memory_bank_patches": 43776,
+  "memory_bank_setup_seconds": 1.5270872999972198,
+  "mean_inference_ms": 303.4160380016935,
+  "peak_gpu_memory_mb": 142.50341796875,
+  "peak_gpu_reserved_mb": 168.0,
+  "baseline_calibration_error": null,
+  "baseline_test_score_error": null,
+  "baseline_test_map_error": null
+}

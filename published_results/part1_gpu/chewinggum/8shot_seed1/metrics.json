@@ -1,0 +1,30 @@
+{
+  "category": "chewinggum",
+  "shots": 8,
+  "seed": 1,
+  "test_images": 150,
+  "image_auroc": 0.4998000000000001,
+  "image_ap": 0.7101566075558574,
+  "pixel_auroc": 0.5906779080018195,
+  "pixel_ap": 0.012089271653160587,
+  "pixel_aupro_030": 0.27175716231218183,
+  "threshold": 0.7968025147914887,
+  "contract_id": "757be6a3161f3b4fe11a9780f15c5d453e4b8002c53833e8fd178e9d220a36ff",
+  "mean_inference_ms": 23.97789600150039,
+  "device": "cuda:0",
+  "gpu_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "peak_gpu_memory_mb": 68.36865234375,
+  "peak_gpu_reserved_mb": 672.0,
+  "peak_gpu_memory_including_evaluation_mb": 265.80126953125,
+  "short_edge": 448,
+  "input_shapes_hw": [
+    [
+      448,
+      532
+    ]
+  ],
+  "warmup_iterations": 5,
+  "timing": "synchronized wall time: CPU image decode/resize, host-device transfers, GPU difference/smoothing/aggregation; no learned feature extraction; excludes warmup, reference setup, saving and metrics",
+  "false_positives": 0,
+  "false_negatives": 95
+}

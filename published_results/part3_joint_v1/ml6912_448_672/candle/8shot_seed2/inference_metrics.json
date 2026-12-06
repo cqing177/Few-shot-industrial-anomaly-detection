@@ -1,0 +1,21 @@
+{
+  "category": "candle",
+  "shots": 8,
+  "seed": 2,
+  "variant": "ml6912_448_672",
+  "test_images": 200,
+  "threshold": 0.08646924085915089,
+  "memory_bank_mib": 234.0,
+  "memory_bank_patches": 159744,
+  "memory_bank_setup_seconds": 8.232038100017235,
+  "calibration_seconds_including_saving": 19.0477587999776,
+  "mean_inference_ms": 918.0274254991673,
+  "median_inference_ms": 901.149199999054,
+  "peak_gpu_memory_mb": 150.951171875,
+  "peak_gpu_reserved_mb": 186.0,
+  "construction_peak_gpu_memory_mb": 151.09521484375,
+  "calibration_peak_gpu_memory_mb": 150.951171875,
+  "bank_sampled_peak_rss_mib": 2728.40625,
+  "test_sampled_peak_rss_mib": 2317.15234375,
+  "inference_stage_wall_seconds": 214.3355140000058
+}

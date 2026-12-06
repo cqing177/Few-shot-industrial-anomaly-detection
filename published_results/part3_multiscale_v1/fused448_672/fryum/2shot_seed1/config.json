@@ -1,0 +1,7 @@
+{
+  "variant": "fused448_672",
+  "threshold": 0.1060001832597396,
+  "pixel_display_threshold": 0.07902779698371884,
+  "source_manifest_sha256": "d5d38552b80aa218395480c669a25c146038bb1323cd2b56b3fda3dd2e01a9ba",
+  "contract_id": "8ae2b024b2a349d32a11109eb02d3e78ac9144ba612469847844d9ff9edfd3de"
+}

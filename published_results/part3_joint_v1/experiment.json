@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "source_contract": "ed3e92dc840b4323259c6d95e858f67df7069f820bea6f79d749dd73c56621f6",
+  "validation1_id": "aa995b5a86f26345b988c86776e3cd773bdbb63ae28e6f5979154262887c126a",
+  "validation8_id": "e0425bbb49db63be3db129a66fe77562f3c38b2519875a567c6b3bbded5c1bae",
+  "scale_control_id": "8ae2b024b2a349d32a11109eb02d3e78ac9144ba612469847844d9ff9edfd3de",
+  "code_sha256": {
+    "part3/validate_joint.py": "36f2e2a85bbe8221f2127bd01057c3b566e0421ba9e506d161584c7316f4cf03",
+    "part3/joint_features.py": "cfbfc98eb67f4d4e6b89cc6c3d58acd836ca5dd6e48fe4eafcb806867a510b56",
+    "part3/multilayer.py": "7cb0d1d48380978af055315f3ef113a0d35a62cfe853ba0551241a4b615c98df",
+    "part3/multiscale.py": "14fb3ea7688080dea2a8e5fabc95aa51d88ba9e4c1abc98186487994f87dd82d",
+    "part3/multilayer_protocol.py": "5d1e24deaffa06109e2f5930f7609a0309a3012a087197404d4f57292ff01bb3",
+    "part3/multilayer_runtime.py": "7113f8b7afd3d3ccde50e6fb26734bb5bc9f668405b14df9188a1b70b3d68ec3",
+    "part3/evaluate_multiscale.py": "51fc584371ca54f246ab0e8858c6426fb38d8d1f03fc4c1373ac21267fad95ff",
+    "part3/validate_multiscale.py": "9b433d5d362db6c7d68224e89765cedf14fede5fdcb8bc42af342524ad426106",
+    "part1/experiment.py": "aff5f0b9a97c776f76be84957a868e72c8b7a91df13c39fe45d55ae6c001f233",
+    "part2/protocol.py": "77aedbe0cb894a01bf0da8d8c2c839cd2c9eed805422d1ef70f8d120aeec3d07",
+    "tools/gpu_part2_metrics.py": "3444907d5bfd94c0af3469f3a7affdc66ce32a5d644b3ee5a0dd122a26b7fef1",
+    "external/AnomalyDINO-main/src/backbones.py": "d11bc1ff548a40a77e561eae2bb154c25b7df4d011d4dfcfaa01a43bee71da11",
+    "external/AnomalyDINO-main/src/utils.py": "ae7393a5afabc58aac71ea1de64253661a617fd9fb149e1ba3c438bb08910f3b",
+    "external/AnomalyDINO-main/src/post_eval.py": "96cde0e8729a9b8e5d4706f60b42b8d6b6fb901719f9528810adcc4895930c85",
+    "part3/evaluate_joint.py": "9d82d024a37347f1eb6b5c5816de497a1806d80a2f0f1bf6ce7f33153c2862f1"
+  },
+  "environment": {
+    "python": "3.12.6",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "capability": [
+      8,
+      9
+    ],
+    "cuda": "12.6",
+    "libraries": {
+      "torch": "2.13.0+cu126",
+      "torchvision": "0.28.0+cu126",
+      "numpy": "2.5.0",
+      "Pillow": "12.3.0",
+      "scipy": "1.18.0",
+      "opencv-python": "4.11.0.86",
+      "faiss-cpu": "1.16.0",
+      "scikit-learn": "1.9.0"
+    },
+    "xformers_disabled": "1",
+    "tf32": false,
+    "cpu_threads": 2
+  },
+  "categories": [
+    "candle",
+    "capsules",
+    "cashew",
+    "chewinggum",
+    "fryum",
+    "pipe_fryum"
+  ],
+  "shots": [
+    1,
+    2,
+    4,
+    8
+  ],
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "variants": [
+    "ml6912_672",
+    "ml6912_448_672"
+  ],
+  "scope": "6 categories x 4 shots x 3 seeds x 2 new methods = 144; subset CLI schedules only",
+  "settings": "Frozen float32 ViT-S/14; layers 6/9/12 equal weights; 448/672 equal scale weights; original coordinate alignment, high raw last-layer PCA; no reference masking; no cache",
+  "score": "Original CPU FAISS normalized L2/2; full masked grid top-1%; unchanged native smoothing",
+  "calibration": "Original first 20 normal training images; independent 95th percentile per run",
+  "evaluation": "Unchanged Part 2 full-resolution pixel AUROC and AUPRO@.30; includes normal zero GT",
+  "tiny_max": 0.001,
+  "small_max": 0.01,
+  "std_ddof": 0,
+  "tolerance": 1e-05,
+  "timing": "Synchronized decode through smoothed native map; five extraction warmups; bank/calibration/saving/evaluation excluded; not a matched six-method benchmark",
+  "rss": "Process RSS sampled every 25 ms, observation lower bound; not total RAM or bank payload",
+  "id": "0c7cc40069cb5bc08d5b04c131199960986d4f44617959c5b0e3d40abc37e6eb"
+}

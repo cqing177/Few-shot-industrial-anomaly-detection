@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "runs": 432,
+  "new_joint_runs": 144,
+  "fixed_case_rows": 90,
+  "normal_union_comparison_rows": 509,
+  "normal_union_image_seed_records": 296,
+  "gallery_rendered": true,
+  "no_model_execution": true,
+  "contracts": {
+    "results\\part3_multiscale_v1": "8ae2b024b2a349d32a11109eb02d3e78ac9144ba612469847844d9ff9edfd3de",
+    "server_backup_multilayer\\results\\part3_multilayer_v1": "f2e62729cd57c12ab6fb6e8c74f287918b9cacf823403849eb3ea3f44b0fdd62",
+    "results\\part3_joint_v1": "0c7cc40069cb5bc08d5b04c131199960986d4f44617959c5b0e3d40abc37e6eb"
+  },
+  "source_contract": "ed3e92dc840b4323259c6d95e858f67df7069f820bea6f79d749dd73c56621f6",
+  "gt_masks_checked": 600,
+  "code_sha256": {
+    "analyze_joint_results.py": "996b36f97e6664f5f198ef1e78bd80a2465d4d8d5ad017a26bae6fd58ae44f41",
+    "visualize_multilayer_results.py": "a36ac966623c67231d1997c37e18d211e330f0f712c5a044c5f04f9c685fa3d1",
+    "analyze_multilayer_results.py": "d791fcabc9c1afade7bb90bb9d9ff58284ecf3c0b737779ac26cd7e9dc2cd8f1"
+  },
+  "limitations": [
+    "Pixel metrics verified by saved hashes, not recomputed",
+    "Normal gallery region labels unannotated",
+    "No matched six-method efficiency benchmark"
+  ]
+}

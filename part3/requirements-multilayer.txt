@@ -1,0 +1,14 @@
+# Install compatible CUDA torch + torchvision separately in the chosen environment.
+# Versions are recorded in validation/experiment fingerprints; validation gates reuse.
+numpy
+Pillow
+scipy
+opencv-python==4.11.0.86
+scikit-learn
+faiss-cpu
+matplotlib
+pandas
+PyYAML
+tqdm
+threadpoolctl
+

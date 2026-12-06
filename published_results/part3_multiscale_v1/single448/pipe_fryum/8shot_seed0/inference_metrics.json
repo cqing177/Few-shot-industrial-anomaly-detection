@@ -1,0 +1,17 @@
+{
+  "category": "pipe_fryum",
+  "shots": 8,
+  "seed": 0,
+  "variant": "single448",
+  "test_images": 150,
+  "threshold": 0.14808234382759447,
+  "memory_bank_mib": 108.0,
+  "memory_bank_patches": 73728,
+  "memory_bank_setup_seconds": 2.5386402000149246,
+  "mean_inference_ms": 592.0754866672602,
+  "peak_gpu_memory_mb": 114.2744140625,
+  "peak_gpu_reserved_mb": 130.0,
+  "baseline_calibration_error": 0.0,
+  "baseline_test_score_error": 0.0,
+  "baseline_test_map_error": 0.0
+}

@@ -1,0 +1,10 @@
+{
+  "contract_id": "f2e62729cd57c12ab6fb6e8c74f287918b9cacf823403849eb3ea3f44b0fdd62",
+  "variant": "b12",
+  "layers_1based": [
+    12
+  ],
+  "resolution": 448,
+  "threshold": 0.212998161688447,
+  "feature_cache": false
+}

@@ -1,0 +1,30 @@
+{
+  "category": "capsules",
+  "shots": 1,
+  "seed": 2,
+  "test_images": 160,
+  "image_auroc": 0.5301666666666667,
+  "image_ap": 0.6707727851964564,
+  "pixel_auroc": 0.7139592576034366,
+  "pixel_ap": 0.007302829101761639,
+  "pixel_aupro_030": 0.21102705444195236,
+  "threshold": 0.49811746180057526,
+  "contract_id": "757be6a3161f3b4fe11a9780f15c5d453e4b8002c53833e8fd178e9d220a36ff",
+  "mean_inference_ms": 28.052201251557563,
+  "device": "cuda:0",
+  "gpu_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "peak_gpu_memory_mb": 14.00048828125,
+  "peak_gpu_reserved_mb": 230.0,
+  "peak_gpu_memory_including_evaluation_mb": 159.7490234375,
+  "short_edge": 448,
+  "input_shapes_hw": [
+    [
+      448,
+      672
+    ]
+  ],
+  "warmup_iterations": 5,
+  "timing": "synchronized wall time: CPU image decode/resize, host-device transfers, GPU difference/smoothing/aggregation; no learned feature extraction; excludes warmup, reference setup, saving and metrics",
+  "false_positives": 20,
+  "false_negatives": 64
+}

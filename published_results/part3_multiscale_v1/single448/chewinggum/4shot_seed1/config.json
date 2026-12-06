@@ -1,0 +1,7 @@
+{
+  "variant": "single448",
+  "threshold": 0.15699832116564116,
+  "pixel_display_threshold": 0.10185538887977606,
+  "source_manifest_sha256": "980f07d49449ed504bc2db52705f7f26b048b76164d89141fce1f7c56670852b",
+  "contract_id": "8ae2b024b2a349d32a11109eb02d3e78ac9144ba612469847844d9ff9edfd3de"
+}

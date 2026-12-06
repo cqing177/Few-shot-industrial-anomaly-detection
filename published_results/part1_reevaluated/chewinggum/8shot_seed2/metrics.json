@@ -1,0 +1,34 @@
+{
+  "category": "chewinggum",
+  "shots": 8,
+  "seed": 2,
+  "test_images": 150,
+  "threshold": 0.8097925335168839,
+  "mean_inference_ms": 24.82228199990156,
+  "device": "cuda:0",
+  "gpu_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "peak_gpu_memory_mb": 68.36865234375,
+  "peak_gpu_reserved_mb": 672.0,
+  "peak_gpu_memory_including_evaluation_mb": 265.79443359375,
+  "short_edge": 448,
+  "input_shapes_hw": [
+    [
+      448,
+      532
+    ]
+  ],
+  "warmup_iterations": 5,
+  "timing": "synchronized wall time: CPU image decode/resize, host-device transfers, GPU difference/smoothing/aggregation; no learned feature extraction; excludes warmup, reference setup, saving and metrics",
+  "false_positives": 0,
+  "false_negatives": 100,
+  "pixel_auroc": 0.6012396933039467,
+  "pixel_f1_max": 0.05104895604050887,
+  "pixel_aupro_030": 0.2762852578435608,
+  "image_auroc": 0.5472,
+  "image_ap": 0.746257509565057,
+  "image_f1_max": 0.8065843621399177,
+  "contract_id": "06d6760ea462666068bdbedb7fb36fe51cd696929cd18bfbda06b9ab936b27ec",
+  "source_contract_id": "757be6a3161f3b4fe11a9780f15c5d453e4b8002c53833e8fd178e9d220a36ff",
+  "reevaluation_seconds": 4.24678589999985,
+  "reevaluation_peak_gpu_allocated_mib": 263.9375
+}

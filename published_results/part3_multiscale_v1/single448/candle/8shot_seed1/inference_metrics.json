@@ -1,0 +1,17 @@
+{
+  "category": "candle",
+  "shots": 8,
+  "seed": 1,
+  "variant": "single448",
+  "test_images": 200,
+  "threshold": 0.1530083629218015,
+  "memory_bank_mib": 105.0,
+  "memory_bank_patches": 71680,
+  "memory_bank_setup_seconds": 2.482538600001135,
+  "mean_inference_ms": 265.58328349972726,
+  "peak_gpu_memory_mb": 112.83935546875,
+  "peak_gpu_reserved_mb": 130.0,
+  "baseline_calibration_error": 0.0,
+  "baseline_test_score_error": 0.0,
+  "baseline_test_map_error": 0.0
+}

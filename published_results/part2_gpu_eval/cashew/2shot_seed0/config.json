@@ -1,0 +1,8 @@
+{
+  "threshold": 0.1926162537932396,
+  "pixel_display_threshold": 0.13146820828318595,
+  "display_rule": "Fixed color scale from 99th percentile of calibration patch distances; no test-image normalization",
+  "method": "Official AnomalyDINO; dinov2_vits14; 448; agnostic; reference masking OFF",
+  "pixel_map": "dists2map at original resolution, then evaluation using official metric definitions",
+  "source_manifest_sha256": "092cf7335f6b740e591d2c0026095dafd7aa47a7ee4eeaf61d1e8eda5dddcb62"
+}

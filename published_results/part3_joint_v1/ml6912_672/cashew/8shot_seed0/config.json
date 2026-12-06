@@ -1,0 +1,52 @@
+{
+  "contract_id": "0c7cc40069cb5bc08d5b04c131199960986d4f44617959c5b0e3d40abc37e6eb",
+  "variant": "ml6912_672",
+  "layers_1based": [
+    6,
+    9,
+    12
+  ],
+  "scales": [
+    672
+  ],
+  "layer_weights": [
+    0.3333333333333333,
+    0.3333333333333333,
+    0.3333333333333333
+  ],
+  "scale_weights": [
+    1.0
+  ],
+  "threshold": 0.12294100696841877,
+  "pixel_display_threshold": 0.08041619777679435,
+  "calibration_map_order": [
+    "cashew/train/good/000.JPG",
+    "cashew/train/good/001.JPG",
+    "cashew/train/good/002.JPG",
+    "cashew/train/good/003.JPG",
+    "cashew/train/good/004.JPG",
+    "cashew/train/good/005.JPG",
+    "cashew/train/good/007.JPG",
+    "cashew/train/good/008.JPG",
+    "cashew/train/good/009.JPG",
+    "cashew/train/good/010.JPG",
+    "cashew/train/good/011.JPG",
+    "cashew/train/good/014.JPG",
+    "cashew/train/good/015.JPG",
+    "cashew/train/good/016.JPG",
+    "cashew/train/good/017.JPG",
+    "cashew/train/good/018.JPG",
+    "cashew/train/good/019.JPG",
+    "cashew/train/good/020.JPG",
+    "cashew/train/good/021.JPG",
+    "cashew/train/good/022.JPG"
+  ],
+  "feature_cache": false,
+  "display_rule": "99th percentile calibration distances; not a probability",
+  "normal_stage_regression": {
+    "max_score_error": 0.0,
+    "threshold_error": 0.0,
+    "decisions": "PASS",
+    "masks": "PASS"
+  }
+}

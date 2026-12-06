@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "source_contract": "ed3e92dc840b4323259c6d95e858f67df7069f820bea6f79d749dd73c56621f6",
+  "validation_id": "791e8ad0aaa9fcd899f2b1cdcd7264fd076a3e24ef9f6c84f4b8f273494f89c7",
+  "validation_sha256": "461bef1a80d3aafc66d12a2cc30bfb71476e1cef7c00e70bfa5ea807830b6661",
+  "code_sha256": {
+    "part3/multilayer.py": "7cb0d1d48380978af055315f3ef113a0d35a62cfe853ba0551241a4b615c98df",
+    "part3/multilayer_protocol.py": "5d1e24deaffa06109e2f5930f7609a0309a3012a087197404d4f57292ff01bb3",
+    "part3/multilayer_runtime.py": "7113f8b7afd3d3ccde50e6fb26734bb5bc9f668405b14df9188a1b70b3d68ec3",
+    "part3/validate_multilayer.py": "ca782d9541707d99baf759d9859a8bd842b67eab5400d1ef652e175d32007e23",
+    "part3/evaluate_multilayer.py": "38e1930a71b6d2aa9b450e45011c019ea66ae72447b64f7e36c1ff5fb82034b0",
+    "part3/evaluate_multiscale.py": "51fc584371ca54f246ab0e8858c6426fb38d8d1f03fc4c1373ac21267fad95ff",
+    "part3/validate_multiscale.py": "9b433d5d362db6c7d68224e89765cedf14fede5fdcb8bc42af342524ad426106",
+    "part3/multiscale.py": "14fb3ea7688080dea2a8e5fabc95aa51d88ba9e4c1abc98186487994f87dd82d",
+    "part1/experiment.py": "aff5f0b9a97c776f76be84957a868e72c8b7a91df13c39fe45d55ae6c001f233",
+    "part2/protocol.py": "77aedbe0cb894a01bf0da8d8c2c839cd2c9eed805422d1ef70f8d120aeec3d07",
+    "tools/gpu_part2_metrics.py": "3444907d5bfd94c0af3469f3a7affdc66ce32a5d644b3ee5a0dd122a26b7fef1",
+    "external/AnomalyDINO-main/src/backbones.py": "d11bc1ff548a40a77e561eae2bb154c25b7df4d011d4dfcfaa01a43bee71da11",
+    "external/AnomalyDINO-main/src/utils.py": "ae7393a5afabc58aac71ea1de64253661a617fd9fb149e1ba3c438bb08910f3b",
+    "external/AnomalyDINO-main/src/post_eval.py": "96cde0e8729a9b8e5d4706f60b42b8d6b6fb901719f9528810adcc4895930c85"
+  },
+  "environment": {
+    "python": "3.12.6",
+    "platform": "Linux-5.15.0-186-generic-x86_64-with-glibc2.35",
+    "gpu": "NVIDIA RTX A6000",
+    "capability": [
+      8,
+      6
+    ],
+    "cuda": "12.6",
+    "libraries": {
+      "torch": "2.13.0+cu126",
+      "torchvision": "0.28.0+cu126",
+      "numpy": "2.5.0",
+      "Pillow": "12.3.0",
+      "scipy": "1.18.0",
+      "opencv-python": "4.11.0.86",
+      "faiss-cpu": "1.16.0",
+      "scikit-learn": "1.9.0"
+    },
+    "xformers_disabled": "1",
+    "tf32": false,
+    "cpu_threads": 2
+  },
+  "scope": "72 b12 + 72 ml6912 + 18 l6 + 18 l9",
+  "settings": "Frozen 448; norm-mean-norm layers 6/9/12; PCA raw layer 12; original scorer; no cache",
+  "tolerance": 1e-05,
+  "timing": "Synchronized decode through smoothed native map incl. backbone; excludes saving, bank/calibration/evaluation; warmup 5",
+  "calibration": "Same first 20 normal training images; 95th percentile per run",
+  "metrics": "Original full-resolution pixel evaluator; AUPRO cap .30; macro six classes then population std over three selections",
+  "id": "f2e62729cd57c12ab6fb6e8c74f287918b9cacf823403849eb3ea3f44b0fdd62"
+}

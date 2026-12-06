@@ -1,0 +1,18 @@
+# AnomalyDINO / DINOv2 environment on this Windows machine.
+# CUDA torch and torchvision are inherited from the existing Python installation.
+# CPU FAISS is the option specified in the course guide (--faiss_on_cpu).
+torch
+torchvision
+opencv-python==4.11.0.86
+matplotlib
+Pillow
+numpy
+scipy
+scikit-learn
+faiss-cpu
+tqdm
+tifffile
+PyYAML
+pandas
+pytest
+# timm is only required for the optional DINOv3 backbone and is omitted.

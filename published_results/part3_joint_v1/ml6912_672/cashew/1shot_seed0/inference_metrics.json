@@ -1,0 +1,21 @@
+{
+  "category": "cashew",
+  "shots": 1,
+  "seed": 0,
+  "variant": "ml6912_672",
+  "test_images": 150,
+  "threshold": 0.15754701532423496,
+  "memory_bank_mib": 29.25,
+  "memory_bank_patches": 19968,
+  "memory_bank_setup_seconds": 0.5925590999831911,
+  "calibration_seconds_including_saving": 3.372910600010073,
+  "mean_inference_ms": 185.38065933428393,
+  "median_inference_ms": 185.97209999279585,
+  "peak_gpu_memory_mb": 146.02490234375,
+  "peak_gpu_reserved_mb": 170.0,
+  "construction_peak_gpu_memory_mb": 146.02490234375,
+  "calibration_peak_gpu_memory_mb": 146.02490234375,
+  "bank_sampled_peak_rss_mib": 1625.71875,
+  "test_sampled_peak_rss_mib": 1597.30859375,
+  "inference_stage_wall_seconds": 33.04795899998862
+}

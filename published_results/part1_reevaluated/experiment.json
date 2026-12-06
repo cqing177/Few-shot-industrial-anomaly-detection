@@ -1,0 +1,13 @@
+{
+  "source_contract_id": "757be6a3161f3b4fe11a9780f15c5d453e4b8002c53833e8fd178e9d220a36ff",
+  "evaluator_sha256": "3444907d5bfd94c0af3469f3a7affdc66ce32a5d644b3ee5a0dd122a26b7fef1",
+  "runner_sha256": "91c52c3490ec7cd915db0cdc42fd2f3f46b81161e678deeeca7a0e310cc58bb5",
+  "summary_sha256": "f03eb3993a005f3f51e1667bf775f1eca34416ceb9ecba263ef5a4d77c731544",
+  "torch": "2.13.0+cu126",
+  "numpy": "2.5.0",
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "interpolation": "original float32 bilinear align_corners=False; then float64 metrics",
+  "image_score": "original predictions.csv score; never DINOv2 aggregation",
+  "efficiency": "copied from sealed original inference; reevaluation recorded separately",
+  "id": "06d6760ea462666068bdbedb7fb36fe51cd696929cd18bfbda06b9ab936b27ec"
+}

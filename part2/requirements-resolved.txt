@@ -1,0 +1,15 @@
+# Effective direct dependency versions; CUDA torch/torchvision are inherited.
+torch==2.13.0+cu126
+torchvision==0.28.0+cu126
+opencv-python==4.11.0.86
+matplotlib==3.11.0
+Pillow==12.3.0
+numpy==2.5.0
+scipy==1.18.0
+scikit-learn==1.9.0
+faiss-cpu==1.16.0
+tqdm==4.68.4
+tifffile==2026.11.12
+PyYAML==6.0.3
+pandas==3.0.3
+pytest==9.1.1

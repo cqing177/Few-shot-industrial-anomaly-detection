@@ -1,0 +1,30 @@
+{
+  "category": "candle",
+  "shots": 8,
+  "seed": 0,
+  "test_images": 200,
+  "image_auroc": 0.668,
+  "image_ap": 0.6825664724021732,
+  "pixel_auroc": 0.7984599692255948,
+  "pixel_ap": 0.004676718602069562,
+  "pixel_aupro_030": 0.602238286026036,
+  "threshold": 0.681541383266449,
+  "contract_id": "757be6a3161f3b4fe11a9780f15c5d453e4b8002c53833e8fd178e9d220a36ff",
+  "mean_inference_ms": 20.962952496483922,
+  "device": "cuda:0",
+  "gpu_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "peak_gpu_memory_mb": 62.8056640625,
+  "peak_gpu_reserved_mb": 156.0,
+  "peak_gpu_memory_including_evaluation_mb": 106.99169921875,
+  "short_edge": 448,
+  "input_shapes_hw": [
+    [
+      448,
+      490
+    ]
+  ],
+  "warmup_iterations": 5,
+  "timing": "synchronized wall time: CPU image decode/resize, host-device transfers, GPU difference/smoothing/aggregation; no learned feature extraction; excludes warmup, reference setup, saving and metrics",
+  "false_positives": 0,
+  "false_negatives": 96
+}
